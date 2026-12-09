@@ -1,0 +1,9 @@
+herdr-md-preview
+
+This product includes modified copies of the "changes" and "files" mods and
+the "main" layout shipped with the Herdr desktop app, licensed under the
+Apache License, Version 2.0.
+
+Changes: Markdown preview (md.js), Preview/Diff and Preview/Source toggles,
+changed-line highlighting, Mermaid rendering through mermaid-cli, and the
+main-md layout pointing at the modified mods.
